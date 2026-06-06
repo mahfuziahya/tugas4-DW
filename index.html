@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catatan Pengeluaran</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Catatan Pengeluaran</h1>
+    </header>
+    <div class="container">
+      <div class="card">
+        <h2>Tambah Pengeluaran</h2>
+        <div id="alert" class="alert hidden">harap isi nama dan nominal pengeluaran!</div>
+        <label>Nama Pengeluaran</label>
+        <input type="text" id="nama" placeholder="contoh beli baju" />
+
+        <label> Nominal Harga (Rp)</label>
+        <input type="text" id="nominal" placeholder="contoh 5000" />
+        <button onclick="tambahpengeluaran()">Simpan Data</button>
+      </div>
+
+      <!-- List -->
+      <div class="card">
+        <div class="header-list">
+          <h2>Daftar Pengeluaran</h2>
+          <span id="total" class="total"> Rp 0 </span>
+        </div>
+        <div id="listPengeluaran">
+          <!-- Pengeluaran akan ditampilkan di sini -->
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
